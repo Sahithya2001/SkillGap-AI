@@ -1,4 +1,4 @@
-def generate_rootmap(current_skills, target_role):
+def get_roadmap_prompt(current_skills, target_role):
     
     prompt = f"""
     You are an expert AI career advisor.
